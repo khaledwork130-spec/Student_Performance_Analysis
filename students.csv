@@ -1,0 +1,13 @@
+student_id,name,age,city,math,english,science,attendance
+1,Ahmed,16,Cairo,82,75,90,95
+2,Mona,15,Sohag,91,88,94,98
+3,Omar,16,Giza,65,70,68,80
+4,Sara,15,Alexandria,95,92,97,99
+5,Ali,17,Sohag,58,64,61,72
+6,Nour,16,Cairo,78,85,80,90
+7,Youssef,17,Giza,72,69,75,85
+8,Salma,15,Alexandria,88,90,86,96
+9,Hassan,16,Sohag,49,55,52,65
+10,Laila,17,Cairo,84,81,89,93
+11,Karim,16,Giza,76,73,79,88
+12,Farah,15,Sohag,93,95,91,97
